@@ -1,0 +1,17 @@
+weighting_scheme,regime,mean_score,max_score,pct_days_high_or_severe
+Default (55/20/25),Pre-Crisis (2022–Oct 2023),4.68,18.45,0.0
+Default (55/20/25),Onset Shock (Dec 2023–Mar 2024),34.59,59.76,23.0
+Default (55/20/25),Sustained Diversion (Apr 2024–Dec 2025),51.36,60.55,64.5
+Default (55/20/25),Late 2026 (Jul–Dec 2026),49.34,59.14,57.2
+Equal (33/33/33),Pre-Crisis (2022–Oct 2023),5.1,24.35,0.0
+Equal (33/33/33),Onset Shock (Dec 2023–Mar 2024),34.9,62.09,10.7
+Equal (33/33/33),Sustained Diversion (Apr 2024–Dec 2025),48.35,60.59,42.5
+Equal (33/33/33),Late 2026 (Jul–Dec 2026),46.21,60.3,29.5
+Shortfall-Heavy (70/10/20),Pre-Crisis (2022–Oct 2023),4.37,15.85,0.0
+Shortfall-Heavy (70/10/20),Onset Shock (Dec 2023–Mar 2024),34.69,58.7,37.7
+Shortfall-Heavy (70/10/20),Sustained Diversion (Apr 2024–Dec 2025),54.09,61.43,89.5
+Shortfall-Heavy (70/10/20),Late 2026 (Jul–Dec 2026),52.1,59.06,74.0
+Momentum-Heavy (40/40/20),Pre-Crisis (2022–Oct 2023),5.12,25.5,0.0
+Momentum-Heavy (40/40/20),Onset Shock (Dec 2023–Mar 2024),30.41,54.51,2.5
+Momentum-Heavy (40/40/20),Sustained Diversion (Apr 2024–Dec 2025),40.21,54.16,2.5
+Momentum-Heavy (40/40/20),Late 2026 (Jul–Dec 2026),38.83,52.62,2.3

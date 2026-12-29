@@ -1,0 +1,13 @@
+chokepoint,horizon_days,model,n_eval_days,MAE,RMSE,skill_vs_persist_pct
+Suez Canal,7,Persistence,2173,0.0626,0.0862,0.0
+Suez Canal,7,Ridge (alpha=10),2173,0.0576,0.0823,7.93
+Suez Canal,14,Persistence,2166,0.0639,0.0914,0.0
+Suez Canal,14,Ridge (alpha=10),2166,0.0613,0.0902,4.17
+Bab el-Mandeb,7,Persistence,2173,0.0636,0.0871,0.0
+Bab el-Mandeb,7,Ridge (alpha=10),2173,0.0634,0.1018,0.36
+Bab el-Mandeb,14,Persistence,2166,0.066,0.0972,0.0
+Bab el-Mandeb,14,Ridge (alpha=10),2166,0.0615,0.1049,6.92
+Cape of Good Hope,7,Persistence,2173,0.2886,0.4455,0.0
+Cape of Good Hope,7,Ridge (alpha=10),2173,0.2993,0.5127,-3.71
+Cape of Good Hope,14,Persistence,2166,0.2757,0.4179,0.0
+Cape of Good Hope,14,Ridge (alpha=10),2166,0.3022,0.5089,-9.59

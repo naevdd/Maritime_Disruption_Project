@@ -1,0 +1,3 @@
+series,base_2023_usd_40hq,base_2019_usd_40hq,p_star_C_vs_B_pct,n_valid_weeks,n_weeks_above_p_star,pct_weeks_above_p_star,median_prem_pct,p75_prem_pct,peak_prem_pct,peak_date,avg_annual_cost_B_mn,avg_annual_cost_C_mn,avg_savings_C_over_B_mn,avg_annual_cost_best_ex_post_lb_mn
+WCI Composite,1711.4,1419.43,105.54,156,61,39.1,84.67,143.66,246.91,2024-07-18,65.94,68.83,-2.89,62.16
+Shanghai-Rotterdam,1492.58,1545.92,105.54,155,91,58.71,123.37,189.1,453.87,2024-07-18,96.91,90.51,6.4,86.66

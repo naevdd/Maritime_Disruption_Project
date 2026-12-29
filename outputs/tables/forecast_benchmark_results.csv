@@ -1,0 +1,19 @@
+chokepoint,horizon_days,model,n_eval_days,MAE,RMSE,skill_vs_persist_pct
+Suez Canal,7,Persistence,2173,0.0457,0.07,0.0
+Suez Canal,7,Ridge (alpha=10),2173,0.0445,0.0645,2.69
+Suez Canal,7,RandomForest (d=6),2173,0.0484,0.0686,-5.81
+Suez Canal,14,Persistence,2166,0.0466,0.0748,0.0
+Suez Canal,14,Ridge (alpha=10),2166,0.0491,0.0716,-5.41
+Suez Canal,14,RandomForest (d=6),2166,0.0539,0.0795,-15.82
+Bab el-Mandeb,7,Persistence,2173,0.0457,0.0615,0.0
+Bab el-Mandeb,7,Ridge (alpha=10),2173,0.0427,0.0604,6.68
+Bab el-Mandeb,7,RandomForest (d=6),2173,0.0541,0.0777,-18.43
+Bab el-Mandeb,14,Persistence,2166,0.0456,0.0656,0.0
+Bab el-Mandeb,14,Ridge (alpha=10),2166,0.0471,0.0693,-3.27
+Bab el-Mandeb,14,RandomForest (d=6),2166,0.0576,0.0827,-26.34
+Cape of Good Hope,7,Persistence,2173,0.1195,0.1777,0.0
+Cape of Good Hope,7,Ridge (alpha=10),2173,0.1231,0.1782,-3.07
+Cape of Good Hope,7,RandomForest (d=6),2173,0.1271,0.1934,-6.4
+Cape of Good Hope,14,Persistence,2166,0.1173,0.1627,0.0
+Cape of Good Hope,14,Ridge (alpha=10),2166,0.1261,0.1717,-7.49
+Cape of Good Hope,14,RandomForest (d=6),2166,0.1326,0.2005,-13.1
